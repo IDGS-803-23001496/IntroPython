@@ -9,6 +9,7 @@ print(lista1[3:])
 
 lista1.append("pedro")
 print(lista1)
+
 lista1.insert(2,"Ana")
 print(lista1)
 
@@ -16,6 +17,8 @@ lista1.extend(["uno", 1.1, False])
 print(lista1)
 
 lista1.remove(33)
+
+
 print(lista1)
 lista1.pop()
 print(lista1)
